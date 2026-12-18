@@ -16,7 +16,7 @@ Utilidad en TypeScript que descarga un catálogo de motocicletas y lo guarda en 
 
 El trabajo de grado construyó un prototipo web que recomienda motocicletas según las necesidades del comprador. La versión más completa es [C39-wheel-wise--](https://github.com/cardel-trabajos-de-grado/C39-wheel-wise--), donde se describe el trabajo entero.
 
-El borrador del documento cita este repositorio como el extractor de datos del proyecto. Los commits van de febrero a mayo de 2024.
+El documento del trabajo (julio de 2024) cita este repositorio como el extractor de datos del proyecto. Los commits van de febrero a mayo de 2024.
 
 ## Cómo funciona
 
@@ -51,7 +51,7 @@ Después se crean las tablas con `dbinit.sql`, se definen las variables `SUPA_UR
 
 - `index.ts` importa `scrap.ts`, que busca `motos.json` al cargarse. En una copia limpia ese archivo no existe todavía, porque la descarga del catálogo ocurre después.
 - La carga de `MotoColor` está comentada.
-- El prototipo final consulta una tabla `motos` con los nombres de marca y estilo incluidos, distinta de la tabla `Moto` de este esquema. El borrador menciona la importación de un archivo `.csv`, que no está en el repositorio.
+- El prototipo final consulta una tabla `motos` con los nombres de marca y estilo incluidos, distinta de la tabla `Moto` de este esquema. El documento menciona la importación de un archivo `.csv`, que no está en el repositorio.
 - No hay pruebas automatizadas.
 
 ## Licencia
